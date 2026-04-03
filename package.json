@@ -1,0 +1,16 @@
+{
+  "name": "calc-cli",
+  "version": "1.0.0",
+  "description": "A simple calculator CLI app",
+  "main": "index.js",
+  "bin": {
+    "calc": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["calculator", "cli"],
+  "author": "",
+  "license": "ISC"
+}
